@@ -577,6 +577,7 @@ footer { padding: 0; background: #fff; color: #121212; }
 .about { padding-top: var(--section-space); }
 .finishes { padding-block: var(--section-space); background: #ece3d7; }
 .applications { padding-top: 120px; }
+#professionals { background: #fff; }
 @media (max-width: 700px) {
   .about .about-stats { padding: .75rem 1.25rem; }
   .about .about-stats > div { height: 6rem; min-height: 0; padding: .85rem 0; }
