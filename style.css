@@ -165,7 +165,7 @@ address { color: var(--muted); font-style: normal; margin-top: .75rem; }
 }
 
 /* Shade library */
-.finishes { padding-block: var(--section-space); background: #ece3d7; margin-bottom: var(--section-space); }
+.finishes { padding-block: var(--section-space); background: #ece3d7; }
 .shade-toolbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .65rem; margin-bottom: 1rem; }
 .shade-toolbar .filters { margin: 0; }
 .shade-controls { display: flex; gap: .4rem; }
